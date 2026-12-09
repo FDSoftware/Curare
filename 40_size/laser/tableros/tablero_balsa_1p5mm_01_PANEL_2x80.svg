@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
+  <g data-fuente="fuselaje/patron_balsa_1p5mm.svg" data-pieza="SPL_D_inferior" transform="translate(0.000000000 -435.212000000)">
+    <path stroke-width="0.1" id="SPL_D_inferior" d="M 3.000,438.212 L 274.611,501.712 L 274.611,580.283 L 3.000,577.235 Z" fill="none" stroke="black" />
+  </g>
+  <g data-fuente="fuselaje/patron_balsa_1p5mm.svg" data-pieza="SPL_I_superior" transform="translate(275.611000000 0.000000000)">
+    <path stroke-width="0.1" id="SPL_I_superior" d="M 3.000,3.000 L 274.611,66.500 L 274.611,145.071 L 3.000,142.023 Z" fill="none" stroke="black" />
+  </g>
+  <g data-fuente="fuselaje/patron_balsa_1p5mm.svg" data-pieza="SPL_D_superior" transform="translate(551.222000000 -290.141000000)">
+    <path stroke-width="0.1" id="SPL_D_superior" d="M 3.000,293.141 L 274.611,356.641 L 274.611,435.212 L 3.000,432.164 Z" fill="none" stroke="black" />
+  </g>
+</svg>

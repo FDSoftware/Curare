@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="80mm" viewBox="0 0 900 80">
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S5D" transform="translate(0.000000000 -113.884000000)">
+    <g id="S5D">
+      <path stroke-width="0.1" id="S5D_1" d="M 3.000,128.860 L 21.335,132.099 L 43.282,133.333 L 43.282,130.473 L 48.282,130.473 L 48.282,133.431 L 80.924,132.884 L 119.121,130.921 L 119.121,119.394 L 80.924,117.431 L 48.282,116.884 L 48.282,119.842 L 43.282,119.842 L 43.282,116.983 L 21.335,118.216 L 3.000,121.455 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="S5D_2" d="M 73.770,119.710 L 73.770,130.606 L 71.520,130.606 L 70.770,130.606 L 70.770,119.710 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S5I" transform="translate(120.121000000 0.000000000)">
+    <g id="S5I">
+      <path stroke-width="0.1" id="S5I_1" d="M 3.000,14.976 L 21.335,18.215 L 43.282,19.449 L 43.282,16.589 L 48.282,16.589 L 48.282,19.547 L 80.924,19.000 L 119.121,17.037 L 119.121,5.510 L 80.924,3.547 L 48.282,3.000 L 48.282,5.958 L 43.282,5.958 L 43.282,3.099 L 21.335,4.332 L 3.000,7.571 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="S5I_2" d="M 73.770,5.826 L 73.770,16.722 L 71.520,16.722 L 70.770,16.722 L 70.770,5.826 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S6I" transform="translate(240.242000000 -19.547000000)">
+    <g id="S6I">
+      <path stroke-width="0.1" id="S6I_1" d="M 3.000,34.137 L 20.742,37.293 L 41.897,38.491 L 41.897,35.632 L 46.897,35.632 L 46.897,38.590 L 78.402,38.059 L 115.364,36.146 L 115.364,24.992 L 78.402,23.079 L 46.897,22.547 L 46.897,25.505 L 41.897,25.505 L 41.897,22.647 L 20.742,23.844 L 3.000,27.000 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="S6I_2" d="M 68.931,26.008 L 68.931,35.129 L 65.931,35.129 L 65.931,26.008 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S6D" transform="translate(356.606000000 -133.431000000)">
+    <g id="S6D">
+      <path stroke-width="0.1" id="S6D_1" d="M 3.000,148.022 L 20.742,151.178 L 41.897,152.375 L 41.897,149.516 L 46.897,149.516 L 46.897,152.474 L 78.402,151.943 L 115.364,150.030 L 115.364,138.876 L 78.402,136.963 L 46.897,136.431 L 46.897,139.389 L 41.897,139.389 L 41.897,136.531 L 20.742,137.728 L 3.000,140.884 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="S6D_2" d="M 68.931,139.892 L 68.931,149.013 L 65.931,149.013 L 65.931,139.892 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S7D" transform="translate(472.970000000 -152.474000000)">
+    <g id="S7D">
+      <path stroke-width="0.1" id="S7D_1" d="M 3.000,166.092 L 19.367,169.039 L 38.689,170.146 L 38.689,167.289 L 43.689,167.289 L 43.689,170.246 L 72.559,169.753 L 106.656,167.968 L 106.656,157.753 L 72.559,155.967 L 43.689,155.474 L 43.689,158.432 L 38.689,158.432 L 38.689,155.575 L 19.367,156.682 L 3.000,159.628 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S7I" transform="translate(580.626000000 -38.590000000)">
+    <g id="S7I">
+      <path stroke-width="0.1" id="S7I_1" d="M 3.000,52.208 L 19.367,55.155 L 38.689,56.262 L 38.689,53.405 L 43.689,53.405 L 43.689,56.362 L 72.559,55.869 L 106.656,54.083 L 106.656,43.869 L 72.559,42.083 L 43.689,41.590 L 43.689,44.547 L 38.689,44.547 L 38.689,41.691 L 19.367,42.797 L 3.000,45.744 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S8D" transform="translate(688.282000000 -170.246000000)">
+    <g id="S8D">
+      <path stroke-width="0.1" id="S8D_1" d="M 3.000,182.914 L 18.046,185.656 L 35.608,186.674 L 35.608,183.819 L 40.608,183.819 L 40.608,186.776 L 66.947,186.320 L 98.294,184.659 L 98.294,175.363 L 66.947,173.702 L 40.608,173.246 L 40.608,176.203 L 35.608,176.203 L 35.608,173.348 L 18.046,174.366 L 3.000,177.108 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S8I" transform="translate(787.576000000 -56.362000000)">
+    <g id="S8I">
+      <path stroke-width="0.1" id="S8I_1" d="M 3.000,69.030 L 18.046,71.772 L 35.608,72.790 L 35.608,69.935 L 40.608,69.935 L 40.608,72.892 L 66.947,72.436 L 98.294,70.775 L 98.294,61.479 L 66.947,59.817 L 40.608,59.362 L 40.608,62.319 L 35.608,62.319 L 35.608,59.464 L 18.046,60.482 L 3.000,63.224 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S9I" transform="translate(0.000000000 -52.345000000)">
+    <g id="S9I">
+      <path stroke-width="0.1" id="S9I_1" d="M 3.000,84.612 L 16.731,87.150 L 32.538,88.079 L 32.538,85.226 L 37.538,85.226 L 37.538,88.183 L 61.355,87.765 L 89.960,86.227 L 89.960,77.847 L 61.355,76.309 L 37.538,75.892 L 37.538,78.848 L 32.538,78.848 L 32.538,75.995 L 16.731,76.924 L 3.000,79.462 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S9D" transform="translate(90.960000000 -166.229000000)">
+    <g id="S9D">
+      <path stroke-width="0.1" id="S9D_1" d="M 3.000,198.496 L 16.731,201.034 L 32.538,201.963 L 32.538,199.110 L 37.538,199.110 L 37.538,202.067 L 61.355,201.649 L 89.960,200.111 L 89.960,191.731 L 61.355,190.193 L 37.538,189.776 L 37.538,192.732 L 32.538,192.732 L 32.538,189.879 L 16.731,190.808 L 3.000,193.346 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S10D" transform="translate(181.920000000 -181.520000000)">
+    <g id="S10D">
+      <path stroke-width="0.1" id="S10D_1" d="M 3.000,212.827 L 15.397,215.157 L 29.425,215.997 L 29.425,213.146 L 34.425,213.146 L 34.425,216.102 L 55.685,215.722 L 81.511,214.310 L 81.511,206.858 L 55.685,205.446 L 34.425,205.067 L 34.425,208.022 L 29.425,208.022 L 29.425,205.172 L 15.397,206.011 L 3.000,208.341 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S10I" transform="translate(264.431000000 -67.636000000)">
+    <g id="S10I">
+      <path stroke-width="0.1" id="S10I_1" d="M 3.000,98.943 L 15.397,101.273 L 29.425,102.113 L 29.425,99.262 L 34.425,99.262 L 34.425,102.217 L 55.685,101.838 L 81.511,100.426 L 81.511,92.974 L 55.685,91.562 L 34.425,91.183 L 34.425,94.138 L 29.425,94.138 L 29.425,91.287 L 15.397,92.127 L 3.000,94.457 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S11I" transform="translate(346.942000000 -81.670000000)">
+    <g id="S11I">
+      <path stroke-width="0.1" id="S11I_1" d="M 3.000,111.164 L 14.088,113.103 L 26.372,113.786 L 26.372,110.926 L 31.372,110.926 L 31.372,113.884 L 50.123,113.573 L 73.223,112.398 L 73.223,106.703 L 50.123,105.529 L 31.372,105.217 L 31.372,108.176 L 26.372,108.176 L 26.372,105.315 L 14.088,105.998 L 3.000,107.937 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2p5mm.svg" data-pieza="S11D" transform="translate(421.165000000 -195.555000000)">
+    <g id="S11D">
+      <path stroke-width="0.1" id="S11D_1" d="M 3.000,225.049 L 14.088,226.987 L 26.372,227.671 L 26.372,224.810 L 31.372,224.810 L 31.372,227.768 L 50.123,227.457 L 73.223,226.282 L 73.223,220.588 L 50.123,219.413 L 31.372,219.102 L 31.372,222.060 L 26.372,222.060 L 26.372,219.199 L 14.088,219.883 L 3.000,221.821 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+</svg>

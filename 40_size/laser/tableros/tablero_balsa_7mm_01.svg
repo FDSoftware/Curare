@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="80mm" viewBox="0 0 900 80">
+  <g data-fuente="fuselaje/diseno_balsa_7mm.svg" data-pieza="V51" transform="translate(39.617523394 -23.423476617) rotate(57.994852337110)">
+    <g id="V51">
+      <path stroke-width="0.1" id="V51_1" d="M 33.690,3.000 L 29.980,3.141 L 3.000,45.056 L 6.359,46.730 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_7mm.svg" data-pieza="V53" transform="translate(232.953825214 -96.119745713) rotate(60.848764429909)">
+    <g id="V53">
+      <path stroke-width="0.1" id="V53_1" d="M 45.769,126.247 L 43.609,126.345 L 3.000,198.104 L 5.009,202.058 L 46.051,128.475 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_7mm.svg" data-pieza="V52" transform="translate(102.430738624 -14.720342869) rotate(-63.067346551950)">
+    <g id="V52">
+      <path stroke-width="0.1" id="V52_1" d="M 3.000,52.751 L 39.352,121.723 L 42.739,123.247 L 5.389,49.730 L 4.876,49.749 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+</svg>

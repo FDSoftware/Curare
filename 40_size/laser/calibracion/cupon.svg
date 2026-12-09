@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104mm" height="24mm" viewBox="0 0 104 24">
+  <title>Cupón de escala y ancho de corte; cotas nominales en mm</title>
+  <g id="CORTE" fill="none" stroke="#ff0000" stroke-width="0.05">
+    <path id="cuadrado_10" d="M 47,7 h 10 v 10 h -10 Z"/>
+    <path id="exterior_100x20" d="M 2,2 h 100 v 20 h -100 Z"/>
+  </g>
+</svg>

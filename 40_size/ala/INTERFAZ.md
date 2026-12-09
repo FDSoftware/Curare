@@ -1,0 +1,19 @@
+# Interfaz del ala · mm
+
+`ala.py`: `build(doc)` crea y devuelve el grupo FreeCAD completo. Origen en el BA raíz, cuerda raíz horizontal, X hacia cola, Y transversal, Z arriba. Incidencia impresa +1° respecto al fuselaje; no está aplicada en el módulo.
+
+Diedro de cuerda: **1,397° por panel**. Con la semiala opuesta apoyada en mesa, medir **55 mm hasta el intradós en la junta W13/W14** (|Y|=700, cara exterior de W13). En coordenadas del ala, `chord_z(700)` es +17,07 mm. Los consumidores deben tomar superficies y bisagras de `ala.py`; los ejes de los tubos siguen horizontales en Z=0.
+
+Semienvergadura 725. Estaciones W4–W13 a |Y| = 36, 110, 183, 257, 330, 403, 477, 551, 625, 699. Raíz nueva en Y=0. En el intradós, proyección XY: flap DS843MG **48,6 × 38,6** en (X, |Y|)=(204,146), tapa 48 × 38; alerón DS239HV **54,6 × 52,6** en (194,443), tapa 54 × 52. Transferir después de conformar la piel. El conjunto de mandos aporta tapas, bastidores, servos y transmisiones. El ala aporta los cuatro macizos móviles: flap en |Y|=59–209; alerón en 210–698,7. Llamada de integración: `mandos.build(doc, lower=ala.lower, hinge=ala.hinge, chord_z=ala.chord_z)`.
+
+Unión: **dos tubos de carbono** Ø12/10 y Ø8/6 × 178, paralelos a Y por (X,Z)=(121,0) y (200,0). Deslizan en cuatro vainas de vidrio/epoxi, con fondos a Y=±89,5 y 1 mm total de juego axial. La retención entre semialas es independiente: puente superior de abedul (X=94–109, Y=−25…25, Z=15–18), con un M3 en cada panel (101,±18), bloques de haya encolados a raíz/W4/alma y tuercas autofrenantes cautivas. No se perfora, rosca, encola ni aprieta el carbono.
+
+El acceso al puente ocupa X=91–112 e Y=−28…28, bajo el fuselaje. Se cierra en vuelo con una sola película adhesiva recambiable, resistente al combustible, X=86–117, Y=−34…34. Los mazos Ø2,8 pasan verticalmente por cuatro orificios Ø5 en (174,±8) y (186,±8), con pasacables blando bipestaña de paso interior Ø3,6. Pasar los hilos antes de crimpar las fichas. Tras conformar la piel y antes del acabado, transferir las coordenadas con respecto al BA raíz y la junta, abrir los cuatro pasos y encajar el cuello del pasacables en los 2 mm de madera. No perforar los paños sueltos según su proyección de planta.
+
+Desmontaje: retirar desde el intradós los dos M4 de nylon y sus arandelas, desencajar el ala de los tetones y desconectar los cuatro conectores del fuselaje. Sobre el banco, retirar película y ambos tornillos/arandelas M3, levantar el puente por el extradós y separar los paneles **en Y**, sosteniendo los tubos. Extraer y guardar ambos tubos por las bocas de raíz. Montar en orden inverso y renovar la película. Los STL se retiran durante la construcción; ninguno forma parte de esta unión en vuelo.
+
+Fijación al fuselaje: dos tetones longitudinales Ø6, Y=±17,5, Z=0, desde X=−11 a 50. Atrás, dos tornillos de ala RC de nylon M4 × 25, paso 0,7, entran hacia +Z en **(308, +12)** y **(308, −12)**. El fuselaje aporta el bloque F8 por encima de la junta con ambos receptores coaxiales, los dos tornillos, dos arandelas Ø9 × 0,8 y los orificios delanteros Ø6,2. Con la arandela asentada, la cara bajo cabeza queda a Z=−1,8 y la punta nominal a Z=23,2.
+
+Cada WC4 recibe su propia lengüeta de abedul de **20 × 22 × 2** (X × Y × Z), en X=295…315, |Y|=1…23, Z=−1…+1. Encolar durante el armado del WC4 en dos capas, sin adhesivo entre paneles. Conservar la cara inferior plana a Z=−1 y el agujero completo Ø4,5 hasta el extradós. Abrir el acceso Ø11 desde el intradós hasta esa cara, sin cortar el abedul. La arandela dispone de 1 mm de holgura radial; del taladro al borde posterior del abedul quedan 4,75 mm, y a cada canto lateral 8,75 mm. No perforar en Y=0. Comprobar cabeza, herramienta y enganche reales en F8 antes del montaje.
+
+Para build, despiece, cotas de mesa y límites: [RELEVAMIENTO.md](RELEVAMIENTO.md).

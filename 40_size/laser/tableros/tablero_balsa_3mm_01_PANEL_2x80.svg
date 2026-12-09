@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
+  <g data-fuente="fuselaje/diseno_balsa_3mm.svg" data-pieza="LateralI_proa" transform="translate(0.000000000 0.000000000)">
+    <g id="LateralI_proa">
+      <path stroke-width="0.1" id="LateralI_proa_1" d="M 101.392,96.133 L 3.000,75.813 L 3.000,26.368 L 101.392,26.368 L 104.271,7.403 L 237.748,5.540 L 244.185,8.080 L 251.299,14.007 L 261.461,18.917 L 285.173,26.707 L 327.511,31.617 L 366.467,30.263 L 424.053,25.013 L 496.895,14.176 L 542.676,5.879 L 563.021,3.000 L 605.382,4.693 L 759.000,13.497 L 759.000,113.858 L 605.382,118.824 L 563.021,120.687 L 542.676,121.364 L 496.895,123.227 L 424.053,126.105 L 366.467,128.476 L 327.511,129.831 L 285.173,131.355 L 261.461,132.371 L 251.299,117.808 L 244.185,99.520 L 237.748,96.980 L 104.271,96.133 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="LateralI_proa_2" d="M 559.493,12.041 L 549.482,12.215 L 549.639,21.214 L 559.650,21.039 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_3mm.svg" data-pieza="F7" transform="translate(760.000000000 -498.019000000)">
+    <g id="F7">
+      <path stroke-width="0.1" id="F7_1" d="M 3.000,501.019 L 67.953,501.019 L 67.953,502.369 L 63.584,526.527 L 51.565,541.785 L 35.477,547.225 L 19.388,541.785 L 7.369,526.527 L 3.000,502.369 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_3mm.svg" data-pieza="F6" transform="translate(828.953000000 -477.917000000)">
+    <g id="F6">
+      <path stroke-width="0.1" id="F6_1" d="M 3.000,480.917 L 61.347,480.917 L 61.347,482.267 L 57.372,490.743 L 46.588,496.193 L 32.173,498.019 L 17.759,496.193 L 6.975,490.743 L 3.000,482.267 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="272mm" height="84mm" viewBox="0 0 272 84">
+  <g id="Flap_D_31">
+    <polygon points="10.0,12.0 58.0,12.0 58.0,50.0 10.0,50.0" fill="none" stroke="black" stroke-width="0.1" />
+    <polygon points="29.0,43 52.0,43 52.0,47 29.0,47" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="13.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="13.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="55.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="55.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Flap_D_80">
+    <polygon points="30,64 30,60 33,59 50,75 50,81 38,81 38,75" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="32" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Flap_I_31">
+    <polygon points="77.0,12.0 125.0,12.0 125.0,50.0 77.0,50.0" fill="none" stroke="black" stroke-width="0.1" />
+    <polygon points="96.0,43 119.0,43 119.0,47 96.0,47" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="80.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="80.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="122.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="122.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Flap_I_80">
+    <polygon points="97,64 97,60 100,59 117,75 117,81 105,81 105,75" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="99" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Aleron_D_31">
+    <polygon points="141.0,5.0 195.0,5.0 195.0,57.0 141.0,57.0" fill="none" stroke="black" stroke-width="0.1" />
+    <polygon points="165.5,49 188.5,49 188.5,53 165.5,53" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="144.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="144.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="192.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="192.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Aleron_D_80">
+    <polygon points="164,64 164,60 167,59 184,75 184,81 172,81 172,75" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="166" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Aleron_I_31">
+    <polygon points="208.0,5.0 262.0,5.0 262.0,57.0 208.0,57.0" fill="none" stroke="black" stroke-width="0.1" />
+    <polygon points="232.5,49 255.5,49 255.5,53 232.5,53" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="211.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="211.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="259.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="259.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+  <g id="Aleron_I_80">
+    <polygon points="231,64 231,60 234,59 251,75 251,81 239,81 239,75" fill="none" stroke="black" stroke-width="0.1" />
+    <circle cx="233" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+  </g>
+</svg>

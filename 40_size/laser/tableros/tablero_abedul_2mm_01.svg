@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600mm" height="300mm" viewBox="0 0 600 300">
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Aleron_D_31" transform="translate(-138.000000000 -2.000000000)">
+    <g id="Aleron_D_31">
+      <polygon points="141.0,5.0 195.0,5.0 195.0,57.0 141.0,57.0" fill="none" stroke="black" stroke-width="0.1" />
+      <polygon points="165.5,49 188.5,49 188.5,53 165.5,53" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="144.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="144.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="192.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="192.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Aleron_I_31" transform="translate(-147.000000000 -2.000000000)">
+    <g id="Aleron_I_31">
+      <polygon points="208.0,5.0 262.0,5.0 262.0,57.0 208.0,57.0" fill="none" stroke="black" stroke-width="0.1" />
+      <polygon points="232.5,49 255.5,49 255.5,53 232.5,53" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="211.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="211.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="259.0" cy="8.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="259.0" cy="54.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Flap_D_31" transform="translate(109.000000000 -9.000000000)">
+    <g id="Flap_D_31">
+      <polygon points="10.0,12.0 58.0,12.0 58.0,50.0 10.0,50.0" fill="none" stroke="black" stroke-width="0.1" />
+      <polygon points="29.0,43 52.0,43 52.0,47 29.0,47" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="13.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="13.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="55.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="55.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Flap_I_31" transform="translate(94.000000000 -9.000000000)">
+    <g id="Flap_I_31">
+      <polygon points="77.0,12.0 125.0,12.0 125.0,50.0 77.0,50.0" fill="none" stroke="black" stroke-width="0.1" />
+      <polygon points="96.0,43 119.0,43 119.0,47 96.0,47" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="80.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="80.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="122.0" cy="15.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="122.0" cy="47.0" r="1.1" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Flap_D_80" transform="translate(193.000000000 -56.000000000)">
+    <g id="Flap_D_80">
+      <polygon points="30,64 30,60 33,59 50,75 50,81 38,81 38,75" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="32" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Flap_I_80" transform="translate(150.000000000 -56.000000000)">
+    <g id="Flap_I_80">
+      <polygon points="97,64 97,60 100,59 117,75 117,81 105,81 105,75" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="99" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Aleron_D_80" transform="translate(107.000000000 -56.000000000)">
+    <g id="Aleron_D_80">
+      <polygon points="164,64 164,60 167,59 184,75 184,81 172,81 172,75" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="166" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="mandos/abedul_2mm.svg" data-pieza="Aleron_I_80" transform="translate(64.000000000 -56.000000000)">
+    <g id="Aleron_I_80">
+      <polygon points="231,64 231,60 234,59 251,75 251,81 239,81 239,75" fill="none" stroke="black" stroke-width="0.1" />
+      <circle cx="233" cy="62" r="0.85" fill="none" stroke="black" stroke-width="0.1" />
+    </g>
+  </g>
+  <g data-fuente="ala/abedul_2mm_union.svg" data-pieza="LenguetaM4_D" transform="translate(316.000000000 0.000000000)">
+    <g stroke-width=".08" id="LenguetaM4_D" fill="none" stroke="black">
+      <polygon points="3.0000,3.0000 25.0000,3.0000 25.0000,23.0000 3.0000,23.0000" />
+      <circle cx="14.0000" cy="16.0000" r="2.25" />
+    </g>
+  </g>
+  <g data-fuente="ala/abedul_2mm_union.svg" data-pieza="LenguetaM4_I" transform="translate(316.000000000 0.000000000)">
+    <g stroke-width=".08" id="LenguetaM4_I" fill="none" stroke="black">
+      <polygon points="29.0000,3.0000 51.0000,3.0000 51.0000,23.0000 29.0000,23.0000" />
+      <circle cx="40.0000" cy="16.0000" r="2.25" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_abedul_2mm.svg" data-pieza="HornFusTimon" transform="translate(368.000000000 -42.000000000)">
+    <g id="HornFusTimon">
+      <path stroke-width="0.1" id="HornFusTimon_1" d="M 8.000,63.200 L 3.000,63.200 L 3.000,59.200 L 13.000,48.200 L 13.000,45.000 L 22.000,45.000 L 22.000,48.200 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="HornFusTimon_2" d="M 5.850,61.200 L 5.821,60.980 L 5.736,60.775 L 5.601,60.599 L 5.426,60.464 L 5.221,60.379 L 5.001,60.350 L 4.781,60.379 L 4.576,60.463 L 4.400,60.598 L 4.265,60.774 L 4.179,60.978 L 4.150,61.198 L 4.178,61.418 L 4.263,61.623 L 4.397,61.799 L 4.573,61.935 L 4.778,62.020 L 4.997,62.050 L 5.217,62.022 L 5.422,61.938 L 5.599,61.803 L 5.735,61.628 L 5.820,61.423 L 5.843,61.313 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_abedul_2mm.svg" data-pieza="HornFusElevI" transform="translate(391.000000000 0.000000000)">
+    <g id="HornFusElevI">
+      <path stroke-width="0.1" id="HornFusElevI_1" d="M 8.000,3.000 L 3.000,3.000 L 3.000,7.000 L 13.000,15.000 L 13.000,21.000 L 22.000,21.000 L 22.000,17.000 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="HornFusElevI_2" d="M 5.000,5.850 L 4.780,5.821 L 4.575,5.736 L 4.399,5.601 L 4.264,5.426 L 4.179,5.221 L 4.150,5.001 L 4.179,4.781 L 4.263,4.576 L 4.398,4.400 L 4.574,4.265 L 4.778,4.179 L 4.998,4.150 L 5.218,4.178 L 5.423,4.263 L 5.599,4.397 L 5.735,4.573 L 5.820,4.778 L 5.850,4.997 L 5.822,5.217 L 5.738,5.422 L 5.603,5.599 L 5.428,5.735 L 5.223,5.820 L 5.113,5.843 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_abedul_2mm.svg" data-pieza="HornFusElevD" transform="translate(414.000000000 -21.000000000)">
+    <g id="HornFusElevD">
+      <path stroke-width="0.1" id="HornFusElevD_1" d="M 8.000,24.000 L 3.000,24.000 L 3.000,28.000 L 13.000,36.000 L 13.000,42.000 L 22.000,42.000 L 22.000,38.000 Z" fill="none" stroke="black" />
+      <path stroke-width="0.1" id="HornFusElevD_2" d="M 5.000,26.850 L 4.780,26.821 L 4.575,26.736 L 4.399,26.601 L 4.264,26.426 L 4.179,26.221 L 4.150,26.001 L 4.179,25.781 L 4.263,25.576 L 4.398,25.400 L 4.574,25.265 L 4.778,25.179 L 4.998,25.150 L 5.218,25.178 L 5.423,25.263 L 5.599,25.397 L 5.735,25.573 L 5.820,25.778 L 5.850,25.997 L 5.822,26.217 L 5.738,26.422 L 5.603,26.599 L 5.428,26.735 L 5.223,26.820 L 5.113,26.843 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+</svg>

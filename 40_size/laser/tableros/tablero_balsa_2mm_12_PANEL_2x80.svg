@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
+  <g data-fuente="ala/balsa_2mm_panos_sobremedida.svg" data-pieza="PanoSup3D" transform="translate(0.000000000 -516.482000000)">
+    <polygon stroke-width=".08" id="PanoSup3D" points="3.000,519.482 116.000,520.679 263.000,522.343 449.000,524.706 631.000,527.022 709.000,528.060 709.000,589.202 631.000,592.209 449.000,599.409 263.000,606.775 116.000,612.901 3.000,617.558" fill="none" stroke="black" />
+  </g>
+</svg>

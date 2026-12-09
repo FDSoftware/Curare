@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="80mm" viewBox="0 0 900 80">
+  <g data-fuente="fuselaje/diseno_balsa_12mm.svg" data-pieza="ElevI" transform="translate(0.000000000 0.000000000)">
+    <g id="ElevI">
+      <path stroke-width="0.1" id="ElevI_1" d="M 3.000,3.000 L 3.000,21.965 L 25.691,46.180 L 219.916,42.624 L 264.112,29.924 L 264.112,5.540 L 219.916,5.201 L 25.691,3.169 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_12mm.svg" data-pieza="ElevD" transform="translate(265.112000000 -46.180000000)">
+    <g id="ElevD">
+      <path stroke-width="0.1" id="ElevD_1" d="M 25.691,49.349 L 3.000,49.180 L 3.000,68.145 L 25.691,92.360 L 219.916,88.804 L 264.112,76.104 L 264.112,51.720 L 219.916,51.381 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+</svg>

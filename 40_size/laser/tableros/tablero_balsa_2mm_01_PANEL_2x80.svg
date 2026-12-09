@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
+  <g data-fuente="ala/balsa_2mm_panos_sobremedida.svg" data-pieza="PanoInf1I" transform="translate(0.000000000 -868.223000000)">
+    <polygon stroke-width=".08" id="PanoInf1I" points="3.000,871.223 116.000,884.127 263.000,901.372 449.000,923.192 631.000,944.542 709.000,953.668 709.000,1014.812 631.000,1009.739 449.000,997.902 263.000,985.808 116.000,976.362 3.000,969.317" fill="none" stroke="black" />
+  </g>
+  <g data-fuente="fuselaje/patron_balsa_2mm.svg" data-pieza="piso_cabina" transform="translate(710.000000000 0.000000000)">
+    <path stroke-width="0.1" id="piso_cabina" d="M 3.000,6.387 L 139.313,3.000 L 139.313,64.120 L 3.000,60.733 Z" fill="none" stroke="black" />
+  </g>
+</svg>

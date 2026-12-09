@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
+  <g data-fuente="ala/balsa_2mm_panos_sobremedida.svg" data-pieza="PanoSup1I" transform="translate(0.000000000 -147.587000000)">
+    <polygon stroke-width=".08" id="PanoSup1I" points="3.000,150.587 116.000,163.491 263.000,180.736 449.000,202.556 631.000,223.906 709.000,233.032 709.000,294.175 631.000,289.093 449.000,277.260 263.000,265.168 116.000,255.714 3.000,248.664" fill="none" stroke="black" />
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2mm.svg" data-pieza="F10" transform="translate(710.000000000 -57.039000000)">
+    <g id="F10">
+      <path stroke-width="0.1" id="F10_1" d="M 66.510,117.301 L 3.000,115.689 L 3.000,61.650 L 66.510,60.039 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+  <g data-fuente="fuselaje/diseno_balsa_2mm.svg" data-pieza="F9" transform="translate(777.510000000 0.000000000)">
+    <g id="F9">
+      <path stroke-width="0.1" id="F9_1" d="M 66.510,57.039 L 3.000,55.427 L 3.000,4.612 L 66.510,3.000 Z" fill="none" stroke="black" />
+    </g>
+  </g>
+</svg>

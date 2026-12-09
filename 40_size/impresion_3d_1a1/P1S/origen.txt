@@ -1,0 +1,4 @@
+Curare_40.FCStd  SHA-256: 8daf73415b50bb26da346da3a4aac2dd28e9e41d32957af1e41c0ea8921d90ba
+328 objetos físicos y envolventes.
+485 STL distintos, incluidos los 3 útiles.
+Pose subida y volúmenes de cruce omitidos: 16.

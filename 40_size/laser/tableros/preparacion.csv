@@ -1,0 +1,31 @@
+tablero,material,comercial_mm,terminado_mm,largo_base_mm,ancho_base_mm,planchas_base,largo_panel_mm,ancho_panel_mm,largo_ocupado_con_margen_mm,ancho_ocupado_con_margen_mm,operaciones
+tablero_abedul_12mm_01.svg,abedul,12.0,12.0,600,300,1,600,300,19,44,comprobar espesor y superficie útil antes del corte
+tablero_abedul_1p5mm_01.svg,abedul,1.5,1.5,600,300,1,600,300,598,50,comprobar espesor y superficie útil antes del corte
+tablero_abedul_2mm_01.svg,abedul,2.0,2.0,600,300,1,600,300,439,58,comprobar espesor y superficie útil antes del corte
+tablero_abedul_3mm_01.svg,abedul,3.0,3.0,920,600,1,920,600,918,310,comprobar espesor y superficie útil antes del corte
+tablero_abedul_9mm_01.svg,abedul,9.0,9.0,600,300,1,600,300,455,41,comprobar espesor y superficie útil antes del corte
+tablero_balsa_10mm_01.svg,balsa,10.0,10.0,900,80,1,900,80,287,46,comprobar espesor y superficie útil antes del corte
+tablero_balsa_12mm_01.svg,balsa,12.0,12.0,900,80,1,900,80,533,50,comprobar espesor y superficie útil antes del corte; reservar 150×80 mm del extremo libre: 3 láminas 45×70×12; superponer para un bruto NBD3 de 45×70×36
+tablero_balsa_1p5mm_01_PANEL_2x80.svg,balsa,1.5,1.5,900,80,2,900,160,829,149,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_1p5mm_02_PANEL_2x80.svg,balsa,1.5,1.5,900,80,2,900,160,278,149,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_01_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,853,150,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_02_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,848,150,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_03_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,900,150,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_04_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,900,150,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_05_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,890,158,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_06_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,889,156,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_07_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,877,145,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_08_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,712,113,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_09_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,759,154,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_10_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,712,152,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_11_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,712,105,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2mm_12_PANEL_2x80.svg,balsa,2.0,2.0,900,80,2,900,160,712,105,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_2p5mm_01.svg,balsa,3,2.5,900,80,1,900,80,889,39,calibrar 3 a 2.5 mm; comprobar espesor y superficie útil antes del corte
+tablero_balsa_3mm_01_PANEL_2x80.svg,balsa,3.0,3.0,900,80,2,900,160,894,136,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_3mm_02_PANEL_2x80.svg,balsa,3.0,3.0,900,80,2,900,160,762,136,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_3mm_03_PANEL_2x80.svg,balsa,3.0,3.0,900,80,2,900,160,763,110,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte
+tablero_balsa_6mm_01_PANEL_2x80.svg,balsa,6.0,6.0,900,80,2,900,160,211,111,encolar 2 planchas a canto con veta paralela al largo; comprobar espesor y superficie útil antes del corte; reservar 140×80 mm del extremo libre: 4 brutos 130×10 para apoyos de cabina y fondos
+tablero_balsa_7mm_01.svg,balsa,8,7.0,900,80,1,900,80,235,10,calibrar 8 a 7 mm; comprobar espesor y superficie útil antes del corte
+tablero_balsa_9mm_01.svg,balsa,10,9.0,900,80,1,900,80,617,20,calibrar 10 a 9 mm; comprobar espesor y superficie útil antes del corte
+tablero_contrachapado_3mm_01.svg,contrachapado,3.0,3.0,600,300,1,600,300,455,98,comprobar espesor y superficie útil antes del corte
+reserva_NBD1_balsa_10mm,balsa,10,10,900,80,1,900,80,750,80,"tabla adicional dedicada; cortar 7 láminas de 105×65×10 mm con veta en X y laminar en Z para bruto 105×65×70 mm (NBD1 CAD 99,16×58,35×60,25)"
