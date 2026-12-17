@@ -17,6 +17,9 @@ SPAN = 725
 # Cara exterior de W13 (balsa de 2 mm); aquí terminan las pieles y empieza W14.
 TIP_JOINT_Y = STATIONS[-1] + 1
 U = (0, .025, .05, .10, .16, .22, .30, .37, .45, .55, .65, .75, .85, .92, 1)
+# Nudos MK comunes; las muestras relativas conservan los hombros .025/.85.
+SKIN_U = (.05, .10, .16, .22, .30, .37, .45, .55, .65, .75, .80)
+SKIN_T = (.004, .97, .997)
 # Ordenadas adimensionales respecto a la cuerda de cada vista.
 ROOT = ((0,.0295,.043,.059,.0713,.0773,.0813,.081,.0765,.0675,.0547,.0399,.0244,.0124,0),
         (0,-.0258,-.0388,-.0563,-.0674,-.0752,-.0813,-.0848,-.0802,-.0717,-.0595,-.0425,-.0298,-.0141,0))
@@ -144,6 +147,59 @@ def path(a,b,y,face, inset=0):
     le,te = edges(y)
     xx = [a] + [le+u*(te-le) for u in U if a+.001 < le+u*(te-le) < b-.001] + [b]
     return [(x,surf(x,y,face)+inset) for x in xx]
+
+
+def skin_solid(face,stations,depth):
+    """La misma superficie exterior sirve para piel, película y molde de NBD3."""
+    import FreeCAD as App
+    import Part
+    V = App.Vector
+
+    def section(y):
+        le,te = edges(y)
+        a,b = le+7,hinge(y)[0]-10
+        xx = sorted({a,b,*(le+u*(te-le) for u in SKIN_U),
+                     *(a+t*(b-a) for t in SKIN_T)})
+        outer = [V(x,y,surf(x,y,face)) for x in xx]
+        inner = [V(p.x,p.y,p.z+depth) for p in outer]
+        return outer,inner
+
+    rows = [section(y) for y in stations]
+    faces = []
+
+    def triangle(a,b,c):
+        if (b-a).cross(c-a).Length > 1e-8:
+            faces.append(Part.Face(Part.makePolygon([a,b,c,a])))
+
+    def cap(points):
+        clean = []
+        for point in points:
+            if not clean or (point-clean[-1]).Length > 1e-8:
+                clean.append(point)
+        if len(clean)>1 and (clean[0]-clean[-1]).Length<1e-8:
+            clean.pop()
+        if len(clean)>=3:
+            faces.append(Part.Face(Part.makePolygon(clean+[clean[0]])))
+
+    for (outer0,inner0),(outer1,inner1) in zip(rows,rows[1:]):
+        for i in range(len(outer0)-1):
+            a,b,c,d = outer0[i],outer0[i+1],outer1[i+1],outer1[i]
+            e,f,g,h = inner0[i],inner0[i+1],inner1[i+1],inner1[i]
+            if face == 0:
+                triangle(a,b,c); triangle(a,c,d)
+                triangle(e,g,f); triangle(e,h,g)
+            else:
+                triangle(a,c,b); triangle(a,d,c)
+                triangle(e,f,g); triangle(e,g,h)
+        for i in (0,len(outer0)-1):
+            a,b,c,d = outer0[i],outer1[i],inner1[i],inner0[i]
+            if (i==0 and face==1) or (i==len(outer0)-1 and face==0):
+                a,b,c,d = d,c,b,a
+            triangle(a,b,c); triangle(a,c,d)
+    for end,(outer,inner) in enumerate((rows[0],rows[-1])):
+        points = outer+inner[::-1]
+        cap(points[::-1] if end==0 else points)
+    return Part.makeSolid(Part.makeShell(faces))
 
 
 def calado_tren():
@@ -377,11 +433,6 @@ def build(doc):
         pair(name,solid)
     pair("AlmaContinua",_alma().forma(_geometry()))
 
-    def band(y,a,b,face,inset,depth,n=16):
-        xx = [a+(b-a)*i/n for i in range(n+1)]
-        outside = [(x,surf(x,y,face)+inset) for x in xx]
-        return outside+[(x,z+depth) for x,z in reversed(outside)]
-
     def core(y,a,b,inset=0):
         xx = [a+(b-a)*i/15 for i in range(16)]
         top = [(x,surf(x,y,0)-inset) for x in xx]
@@ -396,7 +447,7 @@ def build(doc):
     stations = (0,110,257,443,625,699,TIP_JOINT_Y)
     spar_stations = _alma().loft_stations(_geometry())
     for face,label,sign in ((0,"Superior",-1),(1,"Inferior",1)):
-        skin = loft(lambda y: band(y,edges(y)[0]+7,hinge(y)[0]-10,face,0,sign*2,40),stations)
+        skin = skin_solid(face,stations,sign*2)
         if face:
             for x,y,w,h in HATCHES:
                 skin = skin.cut(Part.makeBox(w,h,90,V(x-w/2,y-h/2,-45)))
@@ -404,8 +455,7 @@ def build(doc):
         else:
             skin = skin.cut(Part.makeBox(21,28,30,V(91,0,10)))
             # Cierre consumible único sobre la junta. Se retira antes de los M3.
-            film = loft(lambda y:band(y,edges(y)[0]+7,hinge(y)[0]-10,0,0,.08,40),
-                        stations[:2]).common(Part.makeBox(31,34,40,V(86,0,0)))
+            film = skin_solid(0,stations[:2],.08).common(Part.makeBox(31,34,40,V(86,0,0)))
             add(group,"CierreAccesoFilm",film.fuse(film.mirror(V(0,0,0),V(0,1,0))).removeSplitter())
             for x,_ in CONDUITS:
                 skin = skin.cut(Part.makeCylinder(2.5,50,V(x,8,0)))
@@ -414,6 +464,8 @@ def build(doc):
                 grommet = Part.makeCylinder(3.7,5.6,V(x,8,z-3.8)).cut(skin)
                 grommet = grommet.cut(Part.makeCylinder(1.8,7,V(x,8,z-4)))
                 pair("Pasacables"+str(x),grommet)
+        # Sólo fusionar facetas coplanares; conservar los quiebres entre paños.
+        skin = skin.removeSplitter()
         pair("Piel"+label,skin)
         pair("Larguero"+label,loft(lambda y:alma_spar_band(y,face),spar_stations))
     pin = Part.makeCylinder(3,61,V(-11,17.5,0),V(1,0,0))

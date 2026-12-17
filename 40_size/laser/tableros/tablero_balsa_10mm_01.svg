@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="80mm" viewBox="0 0 900 80">
-  <g data-fuente="fuselaje/diseno_balsa_10mm.svg" data-pieza="V1" transform="translate(-1.929327361 32.012120264) rotate(-26.486548607918)">
-    <g id="V1">
-      <path stroke-width="0.1" id="V1_1" d="M 3.000,5.032 L 3.000,13.160 L 23.320,14.176 L 47.027,18.579 L 74.120,27.892 L 121.533,49.905 L 179.107,81.232 L 216.360,97.921 L 268.853,101.552 L 71.072,3.000 Z" fill="none" stroke="black" />
-    </g>
-  </g>
-</svg>

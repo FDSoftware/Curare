@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
-  <g data-fuente="fuselaje/diseno_balsa_6mm.svg" data-pieza="Timon" transform="translate(0.000000000 110.648000000) rotate(-90.000000000000)">
-    <g id="Timon">
-      <path stroke-width="0.1" id="Timon_1" d="M 53.123,10.789 L 3.000,3.000 L 32.125,204.845 L 107.648,207.385 Z" fill="none" stroke="black" />
-    </g>
-  </g>
-</svg>

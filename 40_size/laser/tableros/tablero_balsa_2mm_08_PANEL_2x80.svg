@@ -1,6 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
-  <g data-fuente="ala/balsa_2mm_panos_sobremedida.svg" data-pieza="PanoInf2I" transform="translate(0.000000000 -1126.451000000)">
-    <polygon stroke-width=".08" id="PanoInf2I" points="3.000,1129.451 116.000,1136.496 263.000,1145.942 449.000,1158.036 631.000,1169.873 709.000,1174.946 709.000,1236.090 631.000,1235.070 449.000,1232.747 263.000,1230.378 116.000,1228.730 3.000,1227.544" fill="none" stroke="black" />
-  </g>
-</svg>

@@ -1,0 +1,62 @@
+# Entorno local, Python y registros
+/.idea/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+result.json
+
+# Modelos generados, copias de FreeCAD y exportaciones de fabricación
+*.FCStd
+*.FCStd[0-9]*
+*.FCBak
+*.stl
+*.3mf
+*.gcode
+*.dxf
+*.zip
+
+# Entradas históricas necesarias para FEM, tren y los códigos de grabado
+!/60-size/fem/Ala_W4.FCStd
+!/60-size/tren/Referencia.FCStd
+!/60-size/compras/Curare_60_estimacion_laser_2026-12-17.zip
+
+# Vistas y recortes derivados de los planos originales
+/40_size/**/*.png
+/60-size/**/*.png
+/40_size/**/*.pdf
+/60-size/fuselaje/refuerzos_proa_1a1.pdf
+
+# Plantillas y catálogos generados; los SVG nominales y el montaje SCAD son fuentes
+/60-size/mallas/
+/60-size/tren/soporte/
+/60-size/motor/accesos.scad
+/60-size/motor/calados/
+/60-size/fijacion_ala.svg
+/60-size/perfiles_union.svg
+/60-size/refuerzos_union.svg
+/40_size/laser/tableros/
+
+# Informes de montaje, corte e impresión
+interferencias.csv
+encastres.csv
+/60-size/compras/reparto_costillas.csv
+/60-size/motor/servicio.csv
+/60-size/tren/*.csv
+/60-size/laser_dxf/piezas.csv
+**/bambustudio/*.csv
+**/bambustudio/*.json
+**/bambustudio/mapa.html
+**/bambustudio/config/
+
+# Cálculos FEM (Gmsh y CalculiX)
+/60-size/fem/**/*.csv
+/60-size/fem/**/*.inp
+/60-size/fem/**/*.geo
+/60-size/fem/**/*.msh
+/60-size/fem/**/*.dat
+/60-size/fem/**/*.frd
+/60-size/fem/**/*.sta
+/60-size/fem/**/*.cvg
+/60-size/fem/**/spooles.out

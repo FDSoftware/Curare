@@ -1,6 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900mm" height="160mm" viewBox="0 0 900 160">
-  <g data-fuente="fuselaje/patron_balsa_1p5mm.svg" data-pieza="SPL_I_inferior" transform="translate(0.000000000 -145.071000000)">
-    <path stroke-width="0.1" id="SPL_I_inferior" d="M 3.000,148.071 L 274.611,211.571 L 274.611,290.141 L 3.000,287.093 Z" fill="none" stroke="black" />
-  </g>
-</svg>

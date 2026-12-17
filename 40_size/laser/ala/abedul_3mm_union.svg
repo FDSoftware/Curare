@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="57.000mm" height="21.000mm" viewBox="0 0 57.000 21.000">
-  <g stroke-width=".08" id="PuenteRetencion_unica" fill="none" stroke="black">
-    <polygon points="3.0000,3.0000 53.0000,3.0000 53.0000,18.0000 3.0000,18.0000" />
-    <circle cx="10.0000" cy="10.0000" r="1.6" />
-    <circle cx="46.0000" cy="10.0000" r="1.6" />
-  </g>
-</svg>

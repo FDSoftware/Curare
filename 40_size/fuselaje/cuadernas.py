@@ -114,14 +114,7 @@ def instalar(doc, group):
     f5.Shape = f5_shape
     add_laser_axes(f5, f5_normal)
 
-    def cabin_rise(station):
-        values = [(863, 86), (1050, 174), (1300, 243),
-                  (1540, 263), (1740, 264), (1848, 253)]
-        for (u0, r0), (u1, r1) in zip(values, values[1:]):
-            if station <= u1:
-                t = (station - u0) / (u1 - u0)
-                return r0 + (r1 - r0) * t
-        return values[-1][1]
+    from proa import cabin_rise
 
     def end_former(name, station, slope, direction_sign):
         # Alzado: F6 cae hacia proa, F7 hacia popa, paralela a F5.

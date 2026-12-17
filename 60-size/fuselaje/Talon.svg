@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="163mm" height="95mm" viewBox="0 0 163 95">
+  <title>Curare 60 · patín y poste de cola · perfiles laterales 1:1 · balsa de 10 mm</title>
+  <!-- Hoja 1, trazo 873. Canto superior ajustado al fondo del montaje. -->
+  <g id="PatinCola" fill="none" stroke="black" stroke-width="0.1">
+    <path d="M 3.5473 77.2139483039 L 139.737234982 69.9313245178 L 137.8051326972 90.9283319527 L 133.16553 91.05822 L 122.98045 90.99345 L 110.25703 90.07705 L 95.56715 88.40136 L 82.29389 86.28469 L 64.46483 82.84373 L 54.37209 80.89657 L 33.32807 78.60489 L 20.00658 77.63337 L 3.5473 77.2139483039 Z"/>
+  </g>
+  <!-- Prolongar el bisel de la deriva en ambos cantos traseros después del corte. -->
+  <g id="PosteCola" fill="none" stroke="black" stroke-width="0.1">
+    <path d="M 149.65 5.6747 L 159.6041823096 5.6747 L 151.81 90.16 L 146.17376 90.80603 L 141.8051326972 90.9283319527 L 149.65 5.6747 Z"/>
+  </g>
+</svg>

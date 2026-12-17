@@ -72,6 +72,7 @@ def build(doc):
     import FreeCAD as App
     import Part
     import pletinas
+    import proa
 
     group = doc.addObject("App::DocumentObjectGroup", "FuselajeEmpenaje")
     group.Label = "Fuselaje y empenaje · reconstrucción MK"
@@ -92,6 +93,11 @@ def build(doc):
 
     def loft(key, label, sections, color=(0.82, 0.63, 0.40)):
         return add(key, label, Part.makeLoft([wire(s) for s in sections], True, True), color)
+
+    def contact_area(a, b):
+        return sum(face.common(other).Area
+                   for face in a.Faces for other in b.Faces
+                   if face.BoundBox.intersect(other.BoundBox))
 
     for sign, hand in [(-1, "I"), (1, "D")]:
         sections = []
@@ -124,15 +130,13 @@ def build(doc):
         return outer + inner
 
     nbu = loft("NBU", "NBU · volumen exterior tallado", [
-        deck_station(345, 3690, half_width(345), 34, 2),
-        deck_station(650, 3626, half_width(650), 84, 2),
-        deck_station(860, 3584, half_width(860), 118, 2)])
+        deck_station(u, edge, width, rise, 2)
+        for u, edge, width, rise in proa.nbu_deck_stations(SIDES, half_width)])
     for hand in "ID":
         nbu.Shape = nbu.Shape.cut(doc.getObject("Lateral" + hand).Shape)
-    canopy = loft("Cabina", "Cabina · envolvente aproximada", [
-        deck_station(u, 3555, half_width(u), rise, 1)
-        for u, rise in [(863, 86), (1050, 174), (1300, 243),
-                        (1540, 263), (1740, 264), (1848, 253)]],
+    canopy = loft("Cabina", "Cabina · envolvente por estaciones MK", [
+        deck_station(u, 3555, half_width(u), proa.cabin_rise(u), 1)
+        for u, _ in proa.CABINA_CRESTAS],
         (0.48, 0.73, 0.86))
     for hand in "ID":
         canopy.Shape = canopy.Shape.cut(doc.getObject("Lateral" + hand).Shape)
@@ -209,9 +213,12 @@ def build(doc):
     # intradós inferior enlaza con NBD2; el tren se alivia después sólo donde
     # sus piezas reales cruzan la madera.
     sections = []
-    for u, bottom, outer_depth in ((345 + 3 / MM, 3982, 110),
-                                   (600, 4045, 110), (942, 4238, 155)):
-        outer = half_width(u) - 3
+    # La mejilla exterior envuelve F2: de u900 a u925 recupera los 3 mm
+    # de ancho y mantiene el encuentro a ras hasta enlazar con NBD2.
+    stations = proa.nbd1_stations(SIDES, 3.5, MM)
+    for u, bottom, outer_depth in stations:
+        retranqueo = min(3, max(0, 3 * (925 - u) / 25))
+        outer = half_width(u) - retranqueo
         inner = 14 + (u - 345) * 8 / (925 - 345)
         center_depth = min(70, outer_depth)
         upper = [(-outer, outer_depth), (-inner, center_depth),
@@ -253,14 +260,21 @@ def build(doc):
         return [(y + ry * math.cos(i * math.pi / 16), v + rv * math.sin(i * math.pi / 16))
                 for i in range(32)]
 
-    former("F1", 345, oval(0, 3818, 152, 153), [oval(-7, 3818, 109, 86)])
-    former("F2", 925, [(-173,3572),(173,3572),(173,4094),(-173,4094)],
+    former("F1", proa.ANCLAS["F1"], oval(0, 3818, 152, 153),
+           [oval(-7, 3818, 109, 86)])
+    doc.NBD1.Shape = doc.NBD1.Shape.cut(doc.F1.Shape).removeSplitter()
+    former("F2", proa.ANCLAS["F2"], [(-173,3572),(173,3572),(173,4094),(-173,4094)],
            [oval(0,3816,51,48)])
     # F2 se conserva como cuaderna completa; la cuña se entalla en el BRep
     # exacto de la cuaderna en vez de atravesarla.
     doc.NBD1.Shape = doc.NBD1.Shape.cut(doc.F2.Shape).removeSplitter()
+    for hand in "ID":
+        assert contact_area(doc.NBD1.Shape, doc.getObject("Lateral"+hand).Shape) > 1, \
+            f"NBD1 sin asiento de superficie contra Lateral{hand}"
+    assert contact_area(doc.NBD1.Shape, doc.F1.Shape) > 1, "NBD1 sin asiento en F1"
+    assert contact_area(doc.NBD1.Shape, doc.F2.Shape) > 1, "NBD1 sin asiento en F2"
     # B–B: la bancada se encastra después de abrir el paso del tanque.
-    f3 = former("F3", 1728, [(-175,3568),(175,3568),(175,4114),(137,4114),
+    f3 = former("F3", proa.ANCLAS["F3"], [(-175,3568),(175,3568),(175,4114),(137,4114),
                         (137,4230),(-137,4230),(-137,4114),(-175,4114)],
            [oval(0,3790,153,181)])
     for y in (-17.5, 17.5):
@@ -270,7 +284,8 @@ def build(doc):
     # F5 inclinado (vista B–B) acompaña el cierre posterior de cabina.
     f5 = [(-185,3557),(-185,3418),(-101,3335),(101,3335),
           (185,3418),(185,3557)]
-    f5_face = Part.Face(wire([side(1743 + (3557-v)*.45, v, y*MM) for y,v in f5]))
+    f5_face = Part.Face(wire([side(proa.ANCLAS["F5"] + (3557-v)*.45, v, y*MM)
+                              for y,v in f5]))
     f5_normal = f5_face.normalAt(0,0)
     if f5_normal.x < 0:
         f5_normal = -f5_normal
@@ -359,17 +374,8 @@ def build(doc):
     ala = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(ala)
     skin_stations = (0,110,257,443,625,699,ala.TIP_JOINT_Y)
-    skin_sections = []
-    for y in skin_stations:
-        le, _ = ala.edges(y)
-        a, b = le + 7, ala.hinge(y)[0] - 10
-        xs = [a + (b-a)*i/40 for i in range(41)]
-        outside = [(x, ala.surf(x,y,1)) for x in xs]
-        skin_sections.append([(x,y,z) for x,z in
-                              outside + [(x,z+100) for x,z in reversed(outside)]])
-    # Mismo loft, estaciones y perfil que ala.PielInferior: el molde nace
-    # exactamente en su BRep y sube hacia el ala para tallar su cara real.
-    skin_mold = Part.makeLoft([wire(s) for s in skin_sections],True,True)
+    # API estable del ala: piel real triangulada, también fuente del asiento.
+    skin_mold = ala.skin_solid(1, skin_stations, 100)
     skin_mold_i = skin_mold.mirror(App.Vector(0,0,0),App.Vector(0,1,0))
     mold_clip = Part.makeBox(120,80,200,App.Vector(-40,-40,-80))
     skin_mold = skin_mold.common(mold_clip)
@@ -445,11 +451,23 @@ def build(doc):
     wedge_shape = wedge_shape.cut(
         Part.makeBox(45, 37, 90, App.Vector(4,-18.5,-30)))
     wedge_shape = wedge_shape.removeSplitter()
+    from remate_asiento import aplicar
+    wedge_shape = aplicar(wedge_shape, f3_cutter,
+                          (leading_mold, leading_mold_i))
+    for hand, mold in (("D", skin_mold), ("I", skin_mold_i)):
+        overlap = wedge_shape.common(mold)
+        area = contact_area(wedge_shape, mold)
+        assert overlap.Volume < .001, ("NBD3 penetra la piel " + hand,
+                                       overlap.Volume)
+        assert area > 1, ("NBD3 sin contacto superficial con la piel " + hand,
+                          area)
     wedge = add("NBD3", "NBD3 · cuña transversal de apoyo del intradós",
                 wedge_shape,(0.76, 0.57, 0.36))
     for hand in "ID":
         nbd2 = doc.getObject("NBD2"+hand)
         nbd2.Shape = nbd2.Shape.cut(wedge.Shape).removeSplitter()
+        assert contact_area(nbd2.Shape, doc.getObject("Lateral"+hand).Shape) > 1, \
+            f"NBD2{hand} sin asiento de superficie contra Lateral{hand}"
 
     # Cada estación del empenaje: sección simétrica aproximada; el perfil E–E
     # da ~10 % de espesor respecto de la cuerda total en S7.
@@ -620,6 +638,22 @@ def build(doc):
     for sign in (-1,1):
         end.Shape = end.Shape.cut(Part.makeLoft([wire(tail_section(row,sign,False))
                                                 for row in fixed_rows],True,True))
+    secciones_proa = proa.envelope_sections(SIDES, half_width, side)
+    proa_envelope = Part.makeLoft([wire(section) for section in secciones_proa], True, True)
+    if not proa_envelope.isValid() or len(proa_envelope.Solids) != 1:
+        raise ValueError("La envolvente común de proa no es un sólido único")
+    proa.trim_to_envelope(doc, proa_envelope, (
+        "LateralI", "LateralD", "RefuerzoI", "RefuerzoD",
+        "NBU", "Cabina", "PisoCabina", "ApoyoPisoI", "ApoyoPisoD",
+        "F1", "F2", "F3", "F5", "F9", "F10", "F11",
+        "NBD1", "NBD2I", "NBD2D",
+    ))
+    for hand in "ID":
+        assert contact_area(doc.NBD1.Shape, doc.getObject("Lateral"+hand).Shape) > 1, \
+            f"El recorte AA anuló el asiento NBD1/Lateral{hand}"
+        assert contact_area(doc.getObject("NBD2"+hand).Shape,
+                            doc.getObject("Lateral"+hand).Shape) > 1, \
+            f"El recorte AA anuló el asiento NBD2{hand}/Lateral{hand}"
     pletinas.montar(add, side(672, 3817, -14 * MM), ANGLE, side, MM,
                     (doc.F1, doc.F2, f3))
     # Los largueros se crean después de las cuñas; abrir sus alojamientos aquí
@@ -627,6 +661,8 @@ def build(doc):
     for key in ("EM1", "EM2", "PletinaMotor1", "PletinaMotor2"):
         if doc.NBD1.Shape.BoundBox.intersect(doc.getObject(key).Shape.BoundBox):
             doc.NBD1.Shape = doc.NBD1.Shape.cut(doc.getObject(key).Shape).removeSplitter()
+    assert doc.NBD1.Shape.isValid() and len(doc.NBD1.Shape.Solids) == 1, \
+        "La mejilla deja de ser una pieza enteriza"
     # Ajustar el canto de las cuadernas al ancho interior que varía a lo
     # largo de los 3 mm de espesor. No se modifica la bancada ni sus cajas.
     apoyos = [doc.NBU,doc.LateralI,doc.LateralD,doc.RefuerzoI,doc.RefuerzoD,
@@ -639,6 +675,28 @@ def build(doc):
         cuerpo,*virutas = sorted(forma.Solids,key=lambda s:s.Volume,reverse=True)
         assert all(s.Volume < .01 for s in virutas), cuaderna.Name
         cuaderna.Shape = cuerpo.removeSplitter()
+    section_normal = App.Vector(math.cos(ANGLE),0,math.sin(ANGLE))
+
+    def section(shape, offset):
+        curves = shape.slice(section_normal, offset)
+        if not curves:
+            curves = shape.slice(section_normal, offset+.001) or \
+                shape.slice(section_normal, offset-.001)
+        return Part.makeCompound(curves) if curves else Part.Shape()
+
+    for station in (930, 935, 940):
+        section_offset = (station-1768)*MM
+        for hand in "ID":
+            lateral_section = section(
+                doc.getObject("Lateral"+hand).Shape, section_offset)
+            nbd1_section = section(doc.NBD1.Shape, section_offset)
+            assert not lateral_section.isNull() and not nbd1_section.isNull(), (
+                "Falta sección lateral/NBD1", station, hand)
+            gap = lateral_section.distToShape(nbd1_section)[0]
+            profile_contact = lateral_section.common(nbd1_section).Length
+            assert gap < .05 and profile_contact > .1, (
+                "NBD1 no cierra contra el costado", station, hand,
+                gap, profile_contact)
     radio(doc, group, add)
     import cuadernas
     cuadernas.instalar(doc,group)
@@ -661,16 +719,31 @@ def build(doc):
     # F11 y los costados sin tocar el piso ni su asiento.
     cover = doc.Cabina.Shape
     lift = App.Vector(0, 0, 30)
+    def sweep_overlaps(box, displacement, other):
+        values = (box.XMin, box.XMax, box.YMin, box.YMax, box.ZMin, box.ZMax,
+                  other.XMin, other.XMax, other.YMin, other.YMax,
+                  other.ZMin, other.ZMax)
+        if not all(math.isfinite(value) for value in values):
+            return False
+        return not (box.XMin + min(0, displacement.x) > other.XMax or
+                    box.XMax + max(0, displacement.x) < other.XMin or
+                    box.YMin + min(0, displacement.y) > other.YMax or
+                    box.YMax + max(0, displacement.y) < other.YMin or
+                    box.ZMin + min(0, displacement.z) > other.ZMax or
+                    box.ZMax + max(0, displacement.z) < other.ZMin)
+
     normal = max(doc.F5.Shape.Faces, key=lambda face: face.Area).normalAt(0, 0)
     if normal.x > 0:
         normal = -normal
     for obstacle in group.Group:
         if obstacle.Name in ("Cabina", "PisoCabina", "F6", "F7"):
             continue
-        if not cover.BoundBox.intersect(obstacle.Shape.BoundBox):
+        if not sweep_overlaps(obstacle.Shape.BoundBox, -lift, cover.BoundBox):
             continue
         for cutter in swept_parts(obstacle.Shape, -lift):
-            if cover.BoundBox.intersect(cutter.BoundBox) and \
+            if cutter.isNull() or not cutter.isValid():
+                continue
+            if sweep_overlaps(cutter.BoundBox, App.Vector(), cover.BoundBox) and \
                     cover.common(cutter).Volume > .001:
                 cover = cover.cut(cutter)
     solids = sorted(cover.Solids, key=lambda solid: solid.Volume, reverse=True)
@@ -681,6 +754,10 @@ def build(doc):
     assert cover.BoundBox.ZMax == doc.Cabina.Shape.BoundBox.ZMax
     doc.Cabina.Shape = cover
     doc.Cabina.Label = "Cabina · borde local con holgura de extracción"
+    from ajuste_cabina import ajustar
+    ajustar(doc)
+    from cascaron_frontal import cerrar_flancos
+    cerrar_flancos(doc, secciones_proa, side, MM, ANGLE)
     doc.recompute()
     return group
 

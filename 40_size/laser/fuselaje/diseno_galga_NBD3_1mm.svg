@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="43mm" height="49mm" viewBox="0 0 43 49">
-  <g id="NBD3_banda">
-    <path stroke-width="0.1" id="NBD3_banda_1" d="M 3.071,3.000 L 3.000,7.063 L 18.059,23.527 L 18.062,23.524 L 18.529,23.036 L 18.995,22.547 L 19.462,22.059 L 19.929,21.570 L 20.395,21.082 L 27.079,17.177 L 33.764,14.515 L 39.395,12.570 L 39.395,3.176 Z" fill="none" stroke="black" />
-  </g>
-  <g id="NBD3_centro">
-    <path stroke-width="0.1" id="NBD3_centro_1" d="M 3.000,30.591 L 3.451,31.188 L 3.473,29.922 L 6.973,29.983 L 6.872,35.722 L 13.876,45.004 L 13.876,26.585 L 3.071,26.527 Z" fill="none" stroke="black" />
-  </g>
-</svg>
